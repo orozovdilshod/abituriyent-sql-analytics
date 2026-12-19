@@ -1,0 +1,9 @@
+# Local environment / secrets
+.env
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
